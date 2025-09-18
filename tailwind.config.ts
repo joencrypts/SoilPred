@@ -57,6 +57,22 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Agricultural theme colors
+        healthy: "hsl(var(--healthy))",
+        "healthy-foreground": "hsl(var(--healthy-foreground))",
+        warning: "hsl(var(--warning))",
+        "warning-foreground": "hsl(var(--warning-foreground))",
+        disease: "hsl(var(--disease))",
+        "disease-foreground": "hsl(var(--disease-foreground))",
+        soil: "hsl(var(--soil))",
+        "soil-foreground": "hsl(var(--soil-foreground))",
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'gradient-conic': 'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+        'gradient-leaf': 'var(--gradient-leaf)',
+        'gradient-sunrise': 'var(--gradient-sunrise)',
+        'gradient-soil': 'var(--gradient-soil)',
       },
       borderRadius: {
         lg: "var(--radius)",
